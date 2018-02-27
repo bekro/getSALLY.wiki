@@ -5,4 +5,4 @@ SALLY is born from the idea to improve the usability of a computer controlled te
 
 ## Stuff to do / Brainstorm
 * [Material](Material)
-* Features
+* [Features](Features)
